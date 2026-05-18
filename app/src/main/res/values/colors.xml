@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colors -->
+    <color name="primaryBlue">#1976D2</color>
+    <color name="primaryDarkBlue">#0D47A1</color>
+
+    <!-- Accent Colors -->
+    <color name="green">#43A047</color>
+    <color name="red">#D32F2F</color>
+
+    <!-- Background & UI -->
+    <color name="white">#FFFFFF</color>
+    <color name="lightGray">#F5F5F5</color>
+    <color name="lightBlue">#E3F2FD</color>
+
+    <!-- Text Colors -->
+    <color name="black">#212121</color>
+    <color name="gray">#757575</color>
+
+</resources>
