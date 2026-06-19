@@ -40,6 +40,9 @@ import java.util.concurrent.Executors;
 
 public class SymptomCheckerActivity extends AppCompatActivity {
     public static final String EXTRA_AUTO_EXPLAIN = "com.example.sehatapp.extra.AUTO_EXPLAIN";
+    public static final String EXTRA_GEMMA_ATTACHMENT_URI = "com.example.sehatapp.extra.GEMMA_ATTACHMENT_URI";
+    public static final String EXTRA_GEMMA_ATTACHMENT_MIME = "com.example.sehatapp.extra.GEMMA_ATTACHMENT_MIME";
+    public static final String EXTRA_GEMMA_ATTACHMENT_NAME = "com.example.sehatapp.extra.GEMMA_ATTACHMENT_NAME";
 
     private final ExecutorService executorService = Executors.newSingleThreadExecutor();
     private TFLiteDiseaseClassifier diseaseClassifier;
@@ -67,6 +70,9 @@ public class SymptomCheckerActivity extends AppCompatActivity {
     private Uri pendingAttachmentUri = null;
     private String pendingAttachmentName = null;
     private String pendingAttachmentMime = null;
+    private Uri latestGemmaAttachmentUri = null;
+    private String latestGemmaAttachmentName = null;
+    private String latestGemmaAttachmentMime = null;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -173,6 +179,12 @@ public class SymptomCheckerActivity extends AppCompatActivity {
     private void openChatWithLatestResult() {
         Intent intent = new Intent(this, ChatbotActivity.class);
         intent.putExtra(EXTRA_AUTO_EXPLAIN, true);
+        if (latestGemmaAttachmentUri != null && isMultimodalGemmaAttachment(latestGemmaAttachmentMime)) {
+            intent.putExtra(EXTRA_GEMMA_ATTACHMENT_URI, latestGemmaAttachmentUri.toString());
+            intent.putExtra(EXTRA_GEMMA_ATTACHMENT_MIME, latestGemmaAttachmentMime);
+            intent.putExtra(EXTRA_GEMMA_ATTACHMENT_NAME, latestGemmaAttachmentName);
+            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        }
         startActivity(intent);
     }
 
@@ -272,6 +284,7 @@ public class SymptomCheckerActivity extends AppCompatActivity {
                     } else {
                         attachmentPicker.launch(new String[]{
                                 "image/*",
+                                "audio/*",
                                 "application/pdf",
                                 "text/plain"
                         });
@@ -303,18 +316,33 @@ public class SymptomCheckerActivity extends AppCompatActivity {
         if (!isSupportedAttachment(mime)) {
             String ext = name != null && name.contains(".")
                     ? name.substring(name.lastIndexOf('.')) : "unknown";
-            resultText.setText("⚠️ Cannot read this file type (" + ext + ").\n\nSupported types:\n• Images: JPG, PNG, WEBP, BMP\n• Documents: PDF, TXT");
+            resultText.setText("⚠️ Cannot read this file type (" + ext + ").\n\nSupported types:\n• Images: JPG, PNG, WEBP, BMP\n• Audio: MP3, WAV, M4A, AAC, OGG\n• Documents: PDF, TXT");
             return;
         }
 
         pendingAttachmentUri = uri;
         pendingAttachmentName = name;
         pendingAttachmentMime = mime;
+        if (isMultimodalGemmaAttachment(mime)) {
+            latestGemmaAttachmentUri = uri;
+            latestGemmaAttachmentName = name;
+            latestGemmaAttachmentMime = mime;
+        } else {
+            latestGemmaAttachmentUri = null;
+            latestGemmaAttachmentName = null;
+            latestGemmaAttachmentMime = null;
+        }
 
         String label = name != null ? name : "file";
-        String typeHint = (mime != null && mime.startsWith("image/"))
-                ? "Image attached. Tap Analyze Symptoms to process it."
-                : "File attached. Tap Analyze Symptoms to process it.";
+        String typeHint;
+        if (mime != null && mime.startsWith("audio/")) {
+            typeHint = "Audio attached. Add typed symptoms for the classifier, or tap Discuss with Bot so Gemma can listen directly.";
+            discussBotButton.setEnabled(true);
+        } else if (mime != null && mime.startsWith("image/")) {
+            typeHint = "Image attached. Tap Analyze Symptoms to OCR it for the classifier, or Discuss with Bot for direct Gemma vision.";
+        } else {
+            typeHint = "File attached. Tap Analyze Symptoms to process it.";
+        }
         resultText.setText("📎 Attached: " + label + "\n" + typeHint);
     }
 
@@ -325,9 +353,14 @@ public class SymptomCheckerActivity extends AppCompatActivity {
         if (mime.startsWith("image/webp")) return true;
         if (mime.startsWith("image/bmp"))  return true;
         if (mime.startsWith("image/gif"))  return true;
+        if (mime.startsWith("audio/"))     return true;
         if (mime.equals("application/pdf")) return true;
         if (mime.startsWith("text/"))       return true;
         return false;
+    }
+
+    private boolean isMultimodalGemmaAttachment(String mime) {
+        return mime != null && (mime.startsWith("image/") || mime.startsWith("audio/"));
     }
 
     /**
@@ -342,6 +375,17 @@ public class SymptomCheckerActivity extends AppCompatActivity {
         pendingAttachmentUri = null;
         pendingAttachmentMime = null;
         pendingAttachmentName = null;
+
+        if (mime != null && mime.startsWith("audio/")) {
+            if (symptomText == null || symptomText.trim().isEmpty()) {
+                resultText.setText("Audio is ready for Gemma. Tap Discuss with Bot and ask what you want it to understand from the recording.");
+                discussBotButton.setEnabled(true);
+            } else {
+                resultText.setText("Audio saved for Gemma. Running the text symptom classifier on your typed symptoms...");
+                runClassifierOnText(symptomText);
+            }
+            return;
+        }
 
         if (mime != null && mime.startsWith("image/")) {
             // Always offline — ML Kit OCR + Image Labeling

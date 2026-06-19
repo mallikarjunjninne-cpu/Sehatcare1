@@ -53,6 +53,7 @@ import java.io.FileOutputStream;
 import com.tom_roush.pdfbox.android.PDFBoxResourceLoader;
 import com.tom_roush.pdfbox.pdmodel.PDDocument;
 import com.tom_roush.pdfbox.text.PDFTextStripper;
+import com.google.ai.edge.litertlm.Content;
 
 public class ChatbotActivity extends AppCompatActivity {
     private final List<ChatMessage> messages = new ArrayList<>();
@@ -257,6 +258,8 @@ public class ChatbotActivity extends AppCompatActivity {
 
         uploadButton.setOnClickListener(v -> showUploadOptionsDialog());
 
+        restorePendingAttachmentFromIntent();
+
         maybeAutoExplain();
     }
 
@@ -296,6 +299,28 @@ public class ChatbotActivity extends AppCompatActivity {
         activeReportQuestion = "Check Symptoms: What next?";
         activeReportAttachment = null;
         activeReportClassifier = latestSession != null ? latestSession.classifierSummary : "";
+        if (pendingAttachmentUri != null && isMultimodalGemmaAttachment(pendingAttachmentMime)) {
+            Uri uri = pendingAttachmentUri;
+            String mime = pendingAttachmentMime;
+            String name = pendingAttachmentName;
+            pendingAttachmentUri = null;
+            pendingAttachmentMime = null;
+            pendingAttachmentName = null;
+
+            String kind = mime != null && mime.startsWith("audio/") ? "audio" : "image";
+            String note = "Multimodal " + kind + " attachment sent directly to Gemma: "
+                    + (name == null ? uri.toString() : name);
+            lastAttachmentSummary = note;
+            activeReportAttachment = note;
+            sendPromptWithMultimodalAttachment(
+                    prompt + "\n\nA related " + kind + " attachment is included with this message. Inspect it directly and use it as clinical context if relevant.",
+                    uri,
+                    mime,
+                    name,
+                    "Sending " + kind + " to Gemma for direct understanding..."
+            );
+            return;
+        }
         startGemmaGeneration(prompt);
     }
 
@@ -444,7 +469,7 @@ public class ChatbotActivity extends AppCompatActivity {
 
     private String extractWorkingConditionFromFinalize(String text) {
         if (text == null) return null;
-        String[] lines = text.split("\\r?\\n");git remote -v
+        String[] lines = text.split("\\r?\\n");
         for (String line : lines) {
             if (line == null) continue;
             String trimmed = line.trim();
@@ -709,6 +734,10 @@ public class ChatbotActivity extends AppCompatActivity {
     }
 
     private void startGemmaGeneration(String prompt) {
+        startGemmaGeneration(Collections.singletonList(new Content.Text(prompt)));
+    }
+
+    private void startGemmaGeneration(List<Content> userContents) {
         generationSeq += 1;
         final int generationId = generationSeq;
         isGenerating = true;
@@ -723,7 +752,7 @@ public class ChatbotActivity extends AppCompatActivity {
         showLoadingMessage();
         streamingUiBuffer.setLength(0);
         stickToBottomDuringStream = isAtBottom();
-        gemmaLocalManager.generateReplyStreaming(prompt, new GemmaLocalManager.StreamingCallback() {
+        gemmaLocalManager.generateReplyStreaming(userContents, new GemmaLocalManager.StreamingCallback() {
             @Override
             public void onUpdate(String partialText) {
                 runOnUiThread(() -> {
@@ -1205,7 +1234,7 @@ public class ChatbotActivity extends AppCompatActivity {
         // ── Validate: only accept types we can actually process ──
         if (!isSupportedAttachment(mime)) {
             String ext = name != null && name.contains(".") ? name.substring(name.lastIndexOf('.')) : "unknown";
-            addBotMessage("⚠️ Cannot read this file type (" + ext + ").\n\nSupported types:\n• Images: JPG, PNG, WEBP, BMP\n• Documents: PDF, TXT");
+            addBotMessage("⚠️ Cannot read this file type (" + ext + ").\n\nSupported types:\n• Images: JPG, PNG, WEBP, BMP\n• Audio: MP3, WAV, M4A, AAC, OGG\n• Documents: PDF, TXT");
             return;
         }
 
@@ -1216,9 +1245,14 @@ public class ChatbotActivity extends AppCompatActivity {
         lastAttachmentSummary = null;
 
         String label = name != null ? name : "file";
-        String typeHint = (mime != null && mime.startsWith("image/"))
-                ? "I will read any text and detect objects in it."
-                : "I will extract the content.";
+        String typeHint;
+        if (isMultimodalGemmaAttachment(mime)) {
+            typeHint = (mime != null && mime.startsWith("audio/"))
+                    ? "Gemma will listen to it directly."
+                    : "Gemma will inspect it directly.";
+        } else {
+            typeHint = "I will extract the content.";
+        }
         addBotMessage("📎 Attached: " + label + "\n" + typeHint + "\nType your question and tap Send.");
     }
 
@@ -1235,6 +1269,7 @@ public class ChatbotActivity extends AppCompatActivity {
         if (mime.startsWith("image/webp")) return true;
         if (mime.startsWith("image/bmp"))  return true;
         if (mime.startsWith("image/gif"))  return true;
+        if (mime.startsWith("audio/"))     return true;
         if (mime.equals("application/pdf")) return true;
         if (mime.startsWith("text/"))       return true;
         return false;
@@ -1253,6 +1288,11 @@ public class ChatbotActivity extends AppCompatActivity {
         pendingAttachmentUri = null;
         pendingAttachmentMime = null;
         pendingAttachmentName = null;
+
+        if (isMultimodalGemmaAttachment(mime)) {
+            sendMultimodalAttachment(userQuery, uri, mime, name);
+            return;
+        }
 
         if (mime != null && mime.startsWith("image/")) {
             // Image: run OCR + object detection, combine results, then send to Gemma
@@ -1344,6 +1384,116 @@ public class ChatbotActivity extends AppCompatActivity {
         });
     }
 
+    private void restorePendingAttachmentFromIntent() {
+        Intent intent = getIntent();
+        if (intent == null) {
+            return;
+        }
+
+        String uriText = intent.getStringExtra(SymptomCheckerActivity.EXTRA_GEMMA_ATTACHMENT_URI);
+        String mime = intent.getStringExtra(SymptomCheckerActivity.EXTRA_GEMMA_ATTACHMENT_MIME);
+        if (TextUtils.isEmpty(uriText) || !isMultimodalGemmaAttachment(mime)) {
+            return;
+        }
+
+        Uri uri = Uri.parse(uriText);
+        pendingAttachmentUri = uri;
+        pendingAttachmentMime = mime;
+        pendingAttachmentName = intent.getStringExtra(SymptomCheckerActivity.EXTRA_GEMMA_ATTACHMENT_NAME);
+        lastAttachmentSummary = null;
+
+        String kind = mime.startsWith("audio/") ? "audio" : "image";
+        String label = pendingAttachmentName == null ? "attachment" : pendingAttachmentName;
+        addBotMessage("📎 Attached from symptom check: " + label + "\nGemma will "
+                + (kind.equals("audio") ? "listen to it" : "inspect it") + " directly.");
+    }
+
+    private boolean isMultimodalGemmaAttachment(String mime) {
+        return mime != null && (mime.startsWith("image/") || mime.startsWith("audio/"));
+    }
+
+    private void sendMultimodalAttachment(String userQuery, Uri uri, String mime, String name) {
+        String kind = mime != null && mime.startsWith("audio/") ? "audio" : "image";
+        String note = "Multimodal " + kind + " attachment sent directly to Gemma: "
+                + (name == null ? uri.toString() : name);
+        lastAttachmentSummary = note;
+        activeReportAttachment = note;
+
+        String prompt = buildChatPrompt(latestSession, userQuery,
+                note + "\nPlease inspect/listen to the attached " + kind + " directly. Do not rely on OCR or extracted text only.");
+        sendPromptWithMultimodalAttachment(
+                prompt,
+                uri,
+                mime,
+                name,
+                "Sending " + kind + " to Gemma for direct understanding..."
+        );
+    }
+
+    private void sendPromptWithMultimodalAttachment(String prompt, Uri uri, String mime, String name, String loadingText) {
+        addBotMessage(loadingText);
+        executorService.execute(() -> {
+            try {
+                File mediaFile = copyAttachmentToGemmaCache(uri, mime, name);
+                List<Content> contents = new ArrayList<>();
+                contents.add(new Content.Text(prompt));
+                if (mime != null && mime.startsWith("audio/")) {
+                    contents.add(new Content.AudioFile(mediaFile.getAbsolutePath()));
+                } else {
+                    contents.add(new Content.ImageFile(mediaFile.getAbsolutePath()));
+                }
+                runOnUiThread(() -> startGemmaGeneration(contents));
+            } catch (Exception e) {
+                String message = e.getMessage() == null ? e.toString() : e.getMessage();
+                String fallbackPrompt = prompt + "\n\nAttachment note: the app could not attach the media directly. Details: " + message;
+                runOnUiThread(() -> startGemmaGeneration(fallbackPrompt));
+            }
+        });
+    }
+
+    private File copyAttachmentToGemmaCache(Uri uri, String mime, String name) throws Exception {
+        File target = File.createTempFile("gemma_multimodal_", extensionForAttachment(mime, name), getCacheDir());
+        try (InputStream in = getContentResolver().openInputStream(uri)) {
+            if (in == null) {
+                throw new IllegalStateException("Could not open the selected attachment.");
+            }
+            try (FileOutputStream out = new FileOutputStream(target)) {
+                byte[] buffer = new byte[64 * 1024];
+                int read;
+                while ((read = in.read(buffer)) != -1) {
+                    out.write(buffer, 0, read);
+                }
+            }
+        }
+        return target;
+    }
+
+    private String extensionForAttachment(String mime, String name) {
+        if (name != null) {
+            int dot = name.lastIndexOf('.');
+            if (dot >= 0 && dot < name.length() - 1) {
+                String ext = name.substring(dot).toLowerCase(Locale.US);
+                if (ext.length() <= 8) {
+                    return ext;
+                }
+            }
+        }
+        if (mime == null) {
+            return ".bin";
+        }
+        if (mime.contains("png")) return ".png";
+        if (mime.contains("webp")) return ".webp";
+        if (mime.contains("bmp")) return ".bmp";
+        if (mime.contains("gif")) return ".gif";
+        if (mime.contains("wav")) return ".wav";
+        if (mime.contains("mpeg") || mime.contains("mp3")) return ".mp3";
+        if (mime.contains("mp4") || mime.contains("m4a")) return ".m4a";
+        if (mime.contains("aac")) return ".aac";
+        if (mime.contains("ogg")) return ".ogg";
+        if (mime.startsWith("image/")) return ".jpg";
+        return ".bin";
+    }
+
 
 
     private String getDisplayName(Uri uri) {
@@ -1430,6 +1580,7 @@ public class ChatbotActivity extends AppCompatActivity {
                     } else {
                         attachmentPicker.launch(new String[]{
                                 "image/*",
+                                "audio/*",
                                 "application/pdf",
                                 "text/plain"
                         });

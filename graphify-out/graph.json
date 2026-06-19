@@ -178,7 +178,7 @@
       "label": "ChatbotActivity",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L57",
+      "source_location": "L58",
       "id": "sehatapp_chatbotactivity_chatbotactivity",
       "community": 0,
       "norm_label": "chatbotactivity"
@@ -196,7 +196,7 @@
       "label": "run()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L122",
+      "source_location": "L123",
       "id": "sehatapp_chatbotactivity_run",
       "community": 0,
       "norm_label": "run()"
@@ -205,7 +205,7 @@
       "label": ".onCreate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L135",
+      "source_location": "L136",
       "id": "sehatapp_chatbotactivity_chatbotactivity_oncreate",
       "community": 0,
       "norm_label": ".oncreate()"
@@ -214,7 +214,7 @@
       "label": ".onSaveInstanceState()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L263",
+      "source_location": "L266",
       "id": "sehatapp_chatbotactivity_chatbotactivity_onsaveinstancestate",
       "community": 0,
       "norm_label": ".onsaveinstancestate()"
@@ -223,7 +223,7 @@
       "label": ".maybeAutoExplain()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L269",
+      "source_location": "L272",
       "id": "sehatapp_chatbotactivity_chatbotactivity_maybeautoexplain",
       "community": 0,
       "norm_label": ".maybeautoexplain()"
@@ -232,7 +232,7 @@
       "label": ".sendUserMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L302",
+      "source_location": "L327",
       "id": "sehatapp_chatbotactivity_chatbotactivity_sendusermessage",
       "community": 0,
       "norm_label": ".sendusermessage()"
@@ -241,7 +241,7 @@
       "label": ".handleWhatNextFlowUserReply()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L337",
+      "source_location": "L362",
       "id": "sehatapp_chatbotactivity_chatbotactivity_handlewhatnextflowuserreply",
       "community": 3,
       "norm_label": ".handlewhatnextflowuserreply()"
@@ -250,7 +250,7 @@
       "label": ".parseMenuChoice()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L426",
+      "source_location": "L451",
       "id": "sehatapp_chatbotactivity_chatbotactivity_parsemenuchoice",
       "community": 3,
       "norm_label": ".parsemenuchoice()"
@@ -259,7 +259,7 @@
       "label": ".getWorkingCondition()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L438",
+      "source_location": "L463",
       "id": "sehatapp_chatbotactivity_chatbotactivity_getworkingcondition",
       "community": 3,
       "norm_label": ".getworkingcondition()"
@@ -268,7 +268,7 @@
       "label": ".extractWorkingConditionFromFinalize()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L445",
+      "source_location": "L470",
       "id": "sehatapp_chatbotactivity_chatbotactivity_extractworkingconditionfromfinalize",
       "community": 3,
       "norm_label": ".extractworkingconditionfromfinalize()"
@@ -277,7 +277,7 @@
       "label": ".showWhatNextMenu()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L461",
+      "source_location": "L486",
       "id": "sehatapp_chatbotactivity_chatbotactivity_showwhatnextmenu",
       "community": 3,
       "norm_label": ".showwhatnextmenu()"
@@ -286,7 +286,7 @@
       "label": ".buildWhatNextExplainPrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L479",
+      "source_location": "L504",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextexplainprompt",
       "community": 3,
       "norm_label": ".buildwhatnextexplainprompt()"
@@ -295,7 +295,7 @@
       "label": ".buildWhatNextLowConfidenceFinalizePrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L516",
+      "source_location": "L541",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextlowconfidencefinalizeprompt",
       "community": 3,
       "norm_label": ".buildwhatnextlowconfidencefinalizeprompt()"
@@ -304,7 +304,7 @@
       "label": ".buildWhatNextChoicePrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L559",
+      "source_location": "L584",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextchoiceprompt",
       "community": 3,
       "norm_label": ".buildwhatnextchoiceprompt()"
@@ -313,7 +313,7 @@
       "label": ".buildWhatNextChoice5AnswersPrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L620",
+      "source_location": "L645",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextchoice5answersprompt",
       "community": 3,
       "norm_label": ".buildwhatnextchoice5answersprompt()"
@@ -322,7 +322,7 @@
       "label": ".buildWhatNextRefinePrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L666",
+      "source_location": "L691",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextrefineprompt",
       "community": 3,
       "norm_label": ".buildwhatnextrefineprompt()"
@@ -331,7 +331,7 @@
       "label": ".startGemmaGeneration()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L711",
+      "source_location": "L736",
       "id": "sehatapp_chatbotactivity_chatbotactivity_startgemmageneration",
       "community": 0,
       "norm_label": ".startgemmageneration()"
@@ -340,7 +340,7 @@
       "label": ".stopGeneration()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L815",
+      "source_location": "L844",
       "id": "sehatapp_chatbotactivity_chatbotactivity_stopgeneration",
       "community": 0,
       "norm_label": ".stopgeneration()"
@@ -349,7 +349,7 @@
       "label": ".persistReport()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L855",
+      "source_location": "L884",
       "id": "sehatapp_chatbotactivity_chatbotactivity_persistreport",
       "community": 0,
       "norm_label": ".persistreport()"
@@ -358,7 +358,7 @@
       "label": ".finishGenerationUi()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L871",
+      "source_location": "L900",
       "id": "sehatapp_chatbotactivity_chatbotactivity_finishgenerationui",
       "community": 0,
       "norm_label": ".finishgenerationui()"
@@ -367,7 +367,7 @@
       "label": ".showLoadingMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L884",
+      "source_location": "L913",
       "id": "sehatapp_chatbotactivity_chatbotactivity_showloadingmessage",
       "community": 0,
       "norm_label": ".showloadingmessage()"
@@ -376,7 +376,7 @@
       "label": ".updateLoadingMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L891",
+      "source_location": "L920",
       "id": "sehatapp_chatbotactivity_chatbotactivity_updateloadingmessage",
       "community": 0,
       "norm_label": ".updateloadingmessage()"
@@ -385,7 +385,7 @@
       "label": ".appendStreamingText()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L900",
+      "source_location": "L929",
       "id": "sehatapp_chatbotactivity_chatbotactivity_appendstreamingtext",
       "community": 0,
       "norm_label": ".appendstreamingtext()"
@@ -394,7 +394,7 @@
       "label": ".scheduleStreamUiUpdate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L922",
+      "source_location": "L951",
       "id": "sehatapp_chatbotactivity_chatbotactivity_schedulestreamuiupdate",
       "community": 0,
       "norm_label": ".schedulestreamuiupdate()"
@@ -403,7 +403,7 @@
       "label": ".removeLoadingMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L936",
+      "source_location": "L965",
       "id": "sehatapp_chatbotactivity_chatbotactivity_removeloadingmessage",
       "community": 0,
       "norm_label": ".removeloadingmessage()"
@@ -412,7 +412,7 @@
       "label": ".addUserMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L944",
+      "source_location": "L973",
       "id": "sehatapp_chatbotactivity_chatbotactivity_addusermessage",
       "community": 0,
       "norm_label": ".addusermessage()"
@@ -421,7 +421,7 @@
       "label": ".addBotMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L950",
+      "source_location": "L979",
       "id": "sehatapp_chatbotactivity_chatbotactivity_addbotmessage",
       "community": 0,
       "norm_label": ".addbotmessage()"
@@ -430,7 +430,7 @@
       "label": ".isAtBottom()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L956",
+      "source_location": "L985",
       "id": "sehatapp_chatbotactivity_chatbotactivity_isatbottom",
       "community": 0,
       "norm_label": ".isatbottom()"
@@ -439,7 +439,7 @@
       "label": ".scrollToBottom()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L960",
+      "source_location": "L989",
       "id": "sehatapp_chatbotactivity_chatbotactivity_scrolltobottom",
       "community": 0,
       "norm_label": ".scrolltobottom()"
@@ -448,7 +448,7 @@
       "label": ".openNearbyDoctorSearch()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L971",
+      "source_location": "L1000",
       "id": "sehatapp_chatbotactivity_chatbotactivity_opennearbydoctorsearch",
       "community": 0,
       "norm_label": ".opennearbydoctorsearch()"
@@ -457,7 +457,7 @@
       "label": ".onDestroy()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L990",
+      "source_location": "L1019",
       "id": "sehatapp_chatbotactivity_chatbotactivity_ondestroy",
       "community": 0,
       "norm_label": ".ondestroy()"
@@ -466,7 +466,7 @@
       "label": ".refreshGemmaStatus()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1000",
+      "source_location": "L1029",
       "id": "sehatapp_chatbotactivity_chatbotactivity_refreshgemmastatus",
       "community": 0,
       "norm_label": ".refreshgemmastatus()"
@@ -475,7 +475,7 @@
       "label": ".setGemmaPanelCollapsed()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1006",
+      "source_location": "L1035",
       "id": "sehatapp_chatbotactivity_chatbotactivity_setgemmapanelcollapsed",
       "community": 0,
       "norm_label": ".setgemmapanelcollapsed()"
@@ -484,7 +484,7 @@
       "label": ".saveGemmaReferenceFromText()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1016",
+      "source_location": "L1045",
       "id": "sehatapp_chatbotactivity_chatbotactivity_savegemmareferencefromtext",
       "community": 0,
       "norm_label": ".savegemmareferencefromtext()"
@@ -493,7 +493,7 @@
       "label": ".startPreparingGemmaModel()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1035",
+      "source_location": "L1064",
       "id": "sehatapp_chatbotactivity_chatbotactivity_startpreparinggemmamodel",
       "community": 0,
       "norm_label": ".startpreparinggemmamodel()"
@@ -502,7 +502,7 @@
       "label": ".buildWelcomeMessage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1061",
+      "source_location": "L1090",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwelcomemessage",
       "community": 0,
       "norm_label": ".buildwelcomemessage()"
@@ -511,7 +511,7 @@
       "label": ".buildWhatNextPrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1077",
+      "source_location": "L1106",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildwhatnextprompt",
       "community": 3,
       "norm_label": ".buildwhatnextprompt()"
@@ -520,7 +520,7 @@
       "label": ".isSessionRequest()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1151",
+      "source_location": "L1180",
       "id": "sehatapp_chatbotactivity_chatbotactivity_issessionrequest",
       "community": 3,
       "norm_label": ".issessionrequest()"
@@ -529,7 +529,7 @@
       "label": ".buildChatPrompt()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1160",
+      "source_location": "L1189",
       "id": "sehatapp_chatbotactivity_chatbotactivity_buildchatprompt",
       "community": 3,
       "norm_label": ".buildchatprompt()"
@@ -538,7 +538,7 @@
       "label": ".handleAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1201",
+      "source_location": "L1230",
       "id": "sehatapp_chatbotactivity_chatbotactivity_handleattachment",
       "community": 0,
       "norm_label": ".handleattachment()"
@@ -547,7 +547,7 @@
       "label": ".isSupportedAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1231",
+      "source_location": "L1265",
       "id": "sehatapp_chatbotactivity_chatbotactivity_issupportedattachment",
       "community": 0,
       "norm_label": ".issupportedattachment()"
@@ -556,16 +556,70 @@
       "label": ".extractAndSend()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1247",
+      "source_location": "L1282",
       "id": "sehatapp_chatbotactivity_chatbotactivity_extractandsend",
       "community": 0,
       "norm_label": ".extractandsend()"
     },
     {
+      "label": ".restorePendingAttachmentFromIntent()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1387",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent",
+      "community": 0,
+      "norm_label": ".restorependingattachmentfromintent()"
+    },
+    {
+      "label": ".isMultimodalGemmaAttachment()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1411",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment",
+      "community": 0,
+      "norm_label": ".ismultimodalgemmaattachment()"
+    },
+    {
+      "label": ".sendMultimodalAttachment()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1415",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_sendmultimodalattachment",
+      "community": 0,
+      "norm_label": ".sendmultimodalattachment()"
+    },
+    {
+      "label": ".sendPromptWithMultimodalAttachment()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1433",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment",
+      "community": 0,
+      "norm_label": ".sendpromptwithmultimodalattachment()"
+    },
+    {
+      "label": ".copyAttachmentToGemmaCache()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1454",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_copyattachmenttogemmacache",
+      "community": 0,
+      "norm_label": ".copyattachmenttogemmacache()"
+    },
+    {
+      "label": ".extensionForAttachment()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1471",
+      "id": "sehatapp_chatbotactivity_chatbotactivity_extensionforattachment",
+      "community": 0,
+      "norm_label": ".extensionforattachment()"
+    },
+    {
       "label": ".getDisplayName()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1349",
+      "source_location": "L1499",
       "id": "sehatapp_chatbotactivity_chatbotactivity_getdisplayname",
       "community": 0,
       "norm_label": ".getdisplayname()"
@@ -574,7 +628,7 @@
       "label": ".readTextAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1362",
+      "source_location": "L1512",
       "id": "sehatapp_chatbotactivity_chatbotactivity_readtextattachment",
       "community": 0,
       "norm_label": ".readtextattachment()"
@@ -583,7 +637,7 @@
       "label": ".readPdfAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1388",
+      "source_location": "L1538",
       "id": "sehatapp_chatbotactivity_chatbotactivity_readpdfattachment",
       "community": 0,
       "norm_label": ".readpdfattachment()"
@@ -592,7 +646,7 @@
       "label": ".truncate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1411",
+      "source_location": "L1561",
       "id": "sehatapp_chatbotactivity_chatbotactivity_truncate",
       "community": 0,
       "norm_label": ".truncate()"
@@ -601,7 +655,7 @@
       "label": ".showUploadOptionsDialog()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1424",
+      "source_location": "L1574",
       "id": "sehatapp_chatbotactivity_chatbotactivity_showuploadoptionsdialog",
       "community": 0,
       "norm_label": ".showuploadoptionsdialog()"
@@ -610,7 +664,7 @@
       "label": ".launchCamera()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1441",
+      "source_location": "L1592",
       "id": "sehatapp_chatbotactivity_chatbotactivity_launchcamera",
       "community": 0,
       "norm_label": ".launchcamera()"
@@ -619,7 +673,7 @@
       "label": ".startVoiceInput()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
-      "source_location": "L1459",
+      "source_location": "L1610",
       "id": "sehatapp_chatbotactivity_chatbotactivity_startvoiceinput",
       "community": 0,
       "norm_label": ".startvoiceinput()"
@@ -925,7 +979,7 @@
       "label": "GemmaLocalManager",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager",
       "community": 1,
       "norm_label": "gemmalocalmanager"
@@ -934,7 +988,7 @@
       "label": "StreamingCallback",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L24",
+      "source_location": "L25",
       "id": "sehatapp_gemmalocalmanager_streamingcallback",
       "community": 1,
       "norm_label": "streamingcallback"
@@ -943,7 +997,7 @@
       "label": ".onUpdate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L25",
+      "source_location": "L26",
       "id": "sehatapp_gemmalocalmanager_streamingcallback_onupdate",
       "community": 1,
       "norm_label": ".onupdate()"
@@ -952,7 +1006,7 @@
       "label": ".onDone()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "sehatapp_gemmalocalmanager_streamingcallback_ondone",
       "community": 1,
       "norm_label": ".ondone()"
@@ -961,7 +1015,7 @@
       "label": ".onError()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L29",
+      "source_location": "L30",
       "id": "sehatapp_gemmalocalmanager_streamingcallback_onerror",
       "community": 1,
       "norm_label": ".onerror()"
@@ -970,7 +1024,7 @@
       "label": "PrepareCallback",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L32",
+      "source_location": "L33",
       "id": "sehatapp_gemmalocalmanager_preparecallback",
       "community": 1,
       "norm_label": "preparecallback"
@@ -979,7 +1033,7 @@
       "label": ".onSuccess()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L33",
+      "source_location": "L34",
       "id": "sehatapp_gemmalocalmanager_preparecallback_onsuccess",
       "community": 1,
       "norm_label": ".onsuccess()"
@@ -988,7 +1042,7 @@
       "label": ".onError()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "sehatapp_gemmalocalmanager_preparecallback_onerror",
       "community": 1,
       "norm_label": ".onerror()"
@@ -997,7 +1051,7 @@
       "label": ".GemmaLocalManager()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L45",
+      "source_location": "L46",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_gemmalocalmanager",
       "community": 1,
       "norm_label": ".gemmalocalmanager()"
@@ -1006,7 +1060,7 @@
       "label": ".reset()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L49",
+      "source_location": "L50",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_reset",
       "community": 1,
       "norm_label": ".reset()"
@@ -1015,7 +1069,7 @@
       "label": ".isModelFilePresent()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L55",
+      "source_location": "L56",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_ismodelfilepresent",
       "community": 0,
       "norm_label": ".ismodelfilepresent()"
@@ -1024,7 +1078,7 @@
       "label": ".getStartupStatus()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L59",
+      "source_location": "L60",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_getstartupstatus",
       "community": 0,
       "norm_label": ".getstartupstatus()"
@@ -1033,16 +1087,16 @@
       "label": ".generateReply()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L75",
+      "source_location": "L76",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_generatereply",
-      "community": 4,
+      "community": 1,
       "norm_label": ".generatereply()"
     },
     {
       "label": ".generateReplyStreaming()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L81",
+      "source_location": "L82",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_generatereplystreaming",
       "community": 1,
       "norm_label": ".generatereplystreaming()"
@@ -1051,7 +1105,7 @@
       "label": ".close()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L138",
+      "source_location": "L144",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_close",
       "community": 1,
       "norm_label": ".close()"
@@ -1060,7 +1114,7 @@
       "label": ".cancelGeneration()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L143",
+      "source_location": "L149",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_cancelgeneration",
       "community": 0,
       "norm_label": ".cancelgeneration()"
@@ -1069,7 +1123,7 @@
       "label": ".closeRuntime()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L152",
+      "source_location": "L158",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_closeruntime",
       "community": 1,
       "norm_label": ".closeruntime()"
@@ -1078,7 +1132,7 @@
       "label": ".prepareModelAsync()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L159",
+      "source_location": "L165",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_preparemodelasync",
       "community": 1,
       "norm_label": ".preparemodelasync()"
@@ -1087,7 +1141,7 @@
       "label": ".initializeIfNeeded()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L185",
+      "source_location": "L191",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_initializeifneeded",
       "community": 1,
       "norm_label": ".initializeifneeded()"
@@ -1096,7 +1150,7 @@
       "label": ".getAvailableBytes()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L238",
+      "source_location": "L244",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_getavailablebytes",
       "community": 1,
       "norm_label": ".getavailablebytes()"
@@ -1105,7 +1159,7 @@
       "label": ".formatMb()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L246",
+      "source_location": "L252",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_formatmb",
       "community": 1,
       "norm_label": ".formatmb()"
@@ -1114,7 +1168,7 @@
       "label": ".resolveModelFile()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L253",
+      "source_location": "L259",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_resolvemodelfile",
       "community": 1,
       "norm_label": ".resolvemodelfile()"
@@ -1123,7 +1177,7 @@
       "label": ".resolveFromModelReference()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L285",
+      "source_location": "L291",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_resolvefrommodelreference",
       "community": 1,
       "norm_label": ".resolvefrommodelreference()"
@@ -1132,7 +1186,7 @@
       "label": ".prepareModelFromReference()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L308",
+      "source_location": "L314",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_preparemodelfromreference",
       "community": 1,
       "norm_label": ".preparemodelfromreference()"
@@ -1141,7 +1195,7 @@
       "label": ".copyContentUriToAppModels()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L316",
+      "source_location": "L322",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_copycontenturitoappmodels",
       "community": 1,
       "norm_label": ".copycontenturitoappmodels()"
@@ -1150,16 +1204,16 @@
       "label": ".extractText()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L352",
+      "source_location": "L358",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_extracttext",
-      "community": 2,
+      "community": 1,
       "norm_label": ".extracttext()"
     },
     {
       "label": ".closeQuietly()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/GemmaLocalManager.java",
-      "source_location": "L375",
+      "source_location": "L381",
       "id": "sehatapp_gemmalocalmanager_gemmalocalmanager_closequietly",
       "community": 1,
       "norm_label": ".closequietly()"
@@ -1197,7 +1251,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L1",
       "id": "app_src_main_java_com_example_sehatapp_hybridhealthassistant_java",
-      "community": 4,
+      "community": 5,
       "norm_label": "hybridhealthassistant.java"
     },
     {
@@ -1206,7 +1260,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L13",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant",
-      "community": 4,
+      "community": 5,
       "norm_label": "hybridhealthassistant"
     },
     {
@@ -1215,7 +1269,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L14",
       "id": "sehatapp_hybridhealthassistant_assistantresult",
-      "community": 4,
+      "community": 5,
       "norm_label": "assistantresult"
     },
     {
@@ -1224,7 +1278,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L18",
       "id": "sehatapp_hybridhealthassistant_assistantresult_assistantresult",
-      "community": 4,
+      "community": 5,
       "norm_label": ".assistantresult()"
     },
     {
@@ -1233,7 +1287,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L24",
       "id": "sehatapp_hybridhealthassistant_callback",
-      "community": 4,
+      "community": 5,
       "norm_label": "callback"
     },
     {
@@ -1242,7 +1296,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L25",
       "id": "sehatapp_hybridhealthassistant_callback_onsuccess",
-      "community": 4,
+      "community": 5,
       "norm_label": ".onsuccess()"
     },
     {
@@ -1251,7 +1305,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L27",
       "id": "sehatapp_hybridhealthassistant_callback_onerror",
-      "community": 4,
+      "community": 5,
       "norm_label": ".onerror()"
     },
     {
@@ -1260,7 +1314,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L36",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_hybridhealthassistant",
-      "community": 4,
+      "community": 5,
       "norm_label": ".hybridhealthassistant()"
     },
     {
@@ -1269,7 +1323,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L41",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_getwelcomemessage",
-      "community": 4,
+      "community": 5,
       "norm_label": ".getwelcomemessage()"
     },
     {
@@ -1278,7 +1332,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L49",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_ask",
-      "community": 4,
+      "community": 5,
       "norm_label": ".ask()"
     },
     {
@@ -1287,7 +1341,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L60",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_shutdown",
-      "community": 4,
+      "community": 5,
       "norm_label": ".shutdown()"
     },
     {
@@ -1296,7 +1350,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L66",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_analyze",
-      "community": 4,
+      "community": 5,
       "norm_label": ".analyze()"
     },
     {
@@ -1305,7 +1359,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L112",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_analyzewithgemmaonly",
-      "community": 4,
+      "community": 5,
       "norm_label": ".analyzewithgemmaonly()"
     },
     {
@@ -1314,7 +1368,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L136",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_parsegemmajson",
-      "community": 4,
+      "community": 5,
       "norm_label": ".parsegemmajson()"
     },
     {
@@ -1323,7 +1377,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L156",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_buildstructuredreply",
-      "community": 4,
+      "community": 5,
       "norm_label": ".buildstructuredreply()"
     },
     {
@@ -1332,7 +1386,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L178",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_buildplainreply",
-      "community": 4,
+      "community": 5,
       "norm_label": ".buildplainreply()"
     },
     {
@@ -1341,7 +1395,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L200",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_buildclassifieronlyreply",
-      "community": 4,
+      "community": 5,
       "norm_label": ".buildclassifieronlyreply()"
     },
     {
@@ -1350,7 +1404,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L215",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_formatpredictionsummary",
-      "community": 4,
+      "community": 5,
       "norm_label": ".formatpredictionsummary()"
     },
     {
@@ -1359,7 +1413,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L231",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_builderrormessage",
-      "community": 4,
+      "community": 5,
       "norm_label": ".builderrormessage()"
     },
     {
@@ -1368,7 +1422,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L239",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_ensureclassifierloaded",
-      "community": 4,
+      "community": 5,
       "norm_label": ".ensureclassifierloaded()"
     },
     {
@@ -1377,7 +1431,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L250",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_closequietly",
-      "community": 4,
+      "community": 5,
       "norm_label": ".closequietly()"
     },
     {
@@ -1386,7 +1440,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L260",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_postsuccess",
-      "community": 4,
+      "community": 5,
       "norm_label": ".postsuccess()"
     },
     {
@@ -1395,7 +1449,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/HybridHealthAssistant.java",
       "source_location": "L264",
       "id": "sehatapp_hybridhealthassistant_hybridhealthassistant_posterror",
-      "community": 4,
+      "community": 5,
       "norm_label": ".posterror()"
     },
     {
@@ -1818,7 +1872,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L1",
       "id": "app_src_main_java_com_example_sehatapp_sehatcaretriagerules_java",
-      "community": 5,
+      "community": 4,
       "norm_label": "sehatcaretriagerules.java"
     },
     {
@@ -1827,7 +1881,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L9",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules",
-      "community": 5,
+      "community": 4,
       "norm_label": "sehatcaretriagerules"
     },
     {
@@ -1836,7 +1890,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L63",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules_sehatcaretriagerules",
-      "community": 5,
+      "community": 4,
       "norm_label": ".sehatcaretriagerules()"
     },
     {
@@ -1845,7 +1899,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L66",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules_getseverity",
-      "community": 5,
+      "community": 4,
       "norm_label": ".getseverity()"
     },
     {
@@ -1854,7 +1908,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L81",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules_getadvice",
-      "community": 5,
+      "community": 4,
       "norm_label": ".getadvice()"
     },
     {
@@ -1863,7 +1917,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L91",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules_getdoctor",
-      "community": 5,
+      "community": 4,
       "norm_label": ".getdoctor()"
     },
     {
@@ -1872,7 +1926,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/SehatCareTriageRules.java",
       "source_location": "L96",
       "id": "sehatapp_sehatcaretriagerules_sehatcaretriagerules_getdoctorquery",
-      "community": 5,
+      "community": 4,
       "norm_label": ".getdoctorquery()"
     },
     {
@@ -2050,7 +2104,7 @@
       "label": ".onCreate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L71",
+      "source_location": "L77",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_oncreate",
       "community": 2,
       "norm_label": ".oncreate()"
@@ -2059,7 +2113,7 @@
       "label": ".predictSelectedSymptoms()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L149",
+      "source_location": "L155",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_predictselectedsymptoms",
       "community": 2,
       "norm_label": ".predictselectedsymptoms()"
@@ -2068,7 +2122,7 @@
       "label": ".openChatWithLatestResult()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L173",
+      "source_location": "L179",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_openchatwithlatestresult",
       "community": 2,
       "norm_label": ".openchatwithlatestresult()"
@@ -2077,7 +2131,7 @@
       "label": ".openNearbyDoctorSearch()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L179",
+      "source_location": "L191",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_opennearbydoctorsearch",
       "community": 2,
       "norm_label": ".opennearbydoctorsearch()"
@@ -2086,7 +2140,7 @@
       "label": ".startVoiceInput()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L199",
+      "source_location": "L211",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_startvoiceinput",
       "community": 2,
       "norm_label": ".startvoiceinput()"
@@ -2095,7 +2149,7 @@
       "label": ".onDestroy()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L215",
+      "source_location": "L227",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_ondestroy",
       "community": 2,
       "norm_label": ".ondestroy()"
@@ -2104,7 +2158,7 @@
       "label": ".createClassifier()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L224",
+      "source_location": "L236",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_createclassifier",
       "community": 2,
       "norm_label": ".createclassifier()"
@@ -2113,7 +2167,7 @@
       "label": ".buildClassifierSummary()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L233",
+      "source_location": "L245",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_buildclassifiersummary",
       "community": 2,
       "norm_label": ".buildclassifiersummary()"
@@ -2122,7 +2176,7 @@
       "label": ".formatClassifierResult()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L249",
+      "source_location": "L261",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_formatclassifierresult",
       "community": 2,
       "norm_label": ".formatclassifierresult()"
@@ -2131,7 +2185,7 @@
       "label": ".showUploadOptionsDialog()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L266",
+      "source_location": "L278",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_showuploadoptionsdialog",
       "community": 2,
       "norm_label": ".showuploadoptionsdialog()"
@@ -2140,7 +2194,7 @@
       "label": ".launchCamera()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L283",
+      "source_location": "L296",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_launchcamera",
       "community": 2,
       "norm_label": ".launchcamera()"
@@ -2149,7 +2203,7 @@
       "label": ".handleAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L299",
+      "source_location": "L312",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_handleattachment",
       "community": 2,
       "norm_label": ".handleattachment()"
@@ -2158,16 +2212,25 @@
       "label": ".isSupportedAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L321",
+      "source_location": "L349",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_issupportedattachment",
       "community": 2,
       "norm_label": ".issupportedattachment()"
     },
     {
+      "label": ".isMultimodalGemmaAttachment()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
+      "source_location": "L362",
+      "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_ismultimodalgemmaattachment",
+      "community": 2,
+      "norm_label": ".ismultimodalgemmaattachment()"
+    },
+    {
       "label": ".extractAndAnalyze()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L337",
+      "source_location": "L370",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_extractandanalyze",
       "community": 2,
       "norm_label": ".extractandanalyze()"
@@ -2176,7 +2239,7 @@
       "label": ".runClassifierOnText()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L414",
+      "source_location": "L458",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_runclassifierontext",
       "community": 2,
       "norm_label": ".runclassifierontext()"
@@ -2185,7 +2248,7 @@
       "label": ".getDisplayName()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L471",
+      "source_location": "L515",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_getdisplayname",
       "community": 2,
       "norm_label": ".getdisplayname()"
@@ -2194,7 +2257,7 @@
       "label": ".readTextAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L481",
+      "source_location": "L525",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_readtextattachment",
       "community": 2,
       "norm_label": ".readtextattachment()"
@@ -2203,7 +2266,7 @@
       "label": ".readPdfAttachment()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L499",
+      "source_location": "L543",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_readpdfattachment",
       "community": 2,
       "norm_label": ".readpdfattachment()"
@@ -2212,7 +2275,7 @@
       "label": ".truncate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L517",
+      "source_location": "L561",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_truncate",
       "community": 2,
       "norm_label": ".truncate()"
@@ -2221,7 +2284,7 @@
       "label": ".loadProfileIntoUi()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L522",
+      "source_location": "L566",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_loadprofileintoui",
       "community": 2,
       "norm_label": ".loadprofileintoui()"
@@ -2230,7 +2293,7 @@
       "label": ".saveProfileFromUi()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L531",
+      "source_location": "L575",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_saveprofilefromui",
       "community": 2,
       "norm_label": ".saveprofilefromui()"
@@ -2239,7 +2302,7 @@
       "label": ".parseIntSafe()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L542",
+      "source_location": "L586",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_parseintsafe",
       "community": 2,
       "norm_label": ".parseintsafe()"
@@ -2248,7 +2311,7 @@
       "label": ".parseFloatSafe()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L550",
+      "source_location": "L594",
       "id": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_parsefloatsafe",
       "community": 2,
       "norm_label": ".parsefloatsafe()"
@@ -2259,7 +2322,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L1",
       "id": "app_src_main_java_com_example_sehatapp_tflitediseaseclassifier_java",
-      "community": 5,
+      "community": 4,
       "norm_label": "tflitediseaseclassifier.java"
     },
     {
@@ -2268,7 +2331,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L25",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier",
-      "community": 5,
+      "community": 4,
       "norm_label": "tflitediseaseclassifier"
     },
     {
@@ -2277,7 +2340,7 @@
       "source_file": "",
       "source_location": "",
       "id": "autocloseable",
-      "community": 5,
+      "community": 4,
       "norm_label": "autocloseable"
     },
     {
@@ -2286,7 +2349,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L26",
       "id": "sehatapp_tflitediseaseclassifier_prediction",
-      "community": 5,
+      "community": 4,
       "norm_label": "prediction"
     },
     {
@@ -2295,7 +2358,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L31",
       "id": "sehatapp_tflitediseaseclassifier_prediction_prediction",
-      "community": 5,
+      "community": 4,
       "norm_label": ".prediction()"
     },
     {
@@ -2304,7 +2367,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L37",
       "id": "sehatapp_tflitediseaseclassifier_prediction_formatconfidence",
-      "community": 5,
+      "community": 4,
       "norm_label": ".formatconfidence()"
     },
     {
@@ -2313,7 +2376,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L42",
       "id": "sehatapp_tflitediseaseclassifier_classificationresult",
-      "community": 5,
+      "community": 4,
       "norm_label": "classificationresult"
     },
     {
@@ -2322,7 +2385,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L51",
       "id": "sehatapp_tflitediseaseclassifier_classificationresult_classificationresult",
-      "community": 5,
+      "community": 4,
       "norm_label": ".classificationresult()"
     },
     {
@@ -2331,7 +2394,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L79",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_tflitediseaseclassifier",
-      "community": 5,
+      "community": 4,
       "norm_label": ".tflitediseaseclassifier()"
     },
     {
@@ -2340,7 +2403,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L87",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_classify",
-      "community": 5,
+      "community": 4,
       "norm_label": ".classify()"
     },
     {
@@ -2349,7 +2412,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L122",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_close",
-      "community": 5,
+      "community": 4,
       "norm_label": ".close()"
     },
     {
@@ -2358,7 +2421,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L127",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_toppredictions",
-      "community": 5,
+      "community": 4,
       "norm_label": ".toppredictions()"
     },
     {
@@ -2367,7 +2430,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L147",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_softmax",
-      "community": 5,
+      "community": 4,
       "norm_label": ".softmax()"
     },
     {
@@ -2376,7 +2439,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L168",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_loadmodelfile",
-      "community": 5,
+      "community": 4,
       "norm_label": ".loadmodelfile()"
     },
     {
@@ -2385,7 +2448,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L196",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_readallbytes",
-      "community": 5,
+      "community": 4,
       "norm_label": ".readallbytes()"
     },
     {
@@ -2394,7 +2457,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L206",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_loadlabels",
-      "community": 5,
+      "community": 4,
       "norm_label": ".loadlabels()"
     },
     {
@@ -2403,7 +2466,7 @@
       "source_file": "app/src/main/java/com/example/sehatapp/TFLiteDiseaseClassifier.java",
       "source_location": "L220",
       "id": "sehatapp_tflitediseaseclassifier_tflitediseaseclassifier_totitlecase",
-      "community": 5,
+      "community": 4,
       "norm_label": ".totitlecase()"
     },
     {
@@ -3373,6 +3436,66 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1387",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1411",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1415",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_sendmultimodalattachment"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1433",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1454",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_copyattachmenttogemmacache"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1471",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_extensionforattachment"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
       "source_location": "L848",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3766,6 +3889,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L261",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_oncreate",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
       "source_location": "L237",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3848,6 +3982,28 @@
       "confidence_score": 1.0,
       "source": "sehatapp_chatbotactivity_chatbotactivity_maybeautoexplain",
       "target": "sehatapp_chatbotactivity_chatbotactivity_addusermessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L302",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_maybeautoexplain",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L315",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_maybeautoexplain",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment"
     },
     {
       "relation": "calls",
@@ -4413,6 +4569,17 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1445",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_startgemmageneration"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
@@ -4617,6 +4784,28 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "sehatapp_chatbotactivity_chatbotactivity_extractandsend",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_addbotmessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1407",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_addbotmessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1434",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment",
       "target": "sehatapp_chatbotactivity_chatbotactivity_addbotmessage"
     },
     {
@@ -4875,6 +5064,17 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1422",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendmultimodalattachment",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_buildchatprompt"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
@@ -4943,6 +5143,39 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1249",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_handleattachment",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1292",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_extractandsend",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1293",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_extractandsend",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_sendmultimodalattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
       "source_location": "L797",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -4992,6 +5225,72 @@
       "weight": 1.0,
       "source": "sehatapp_chatbotactivity_chatbotactivity_extractandsend",
       "target": "sehatapp_sehatcareuserprofilestore_userprofile_isempty"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1395",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1395",
+      "weight": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_restorependingattachmentfromintent",
+      "target": "sehatapp_sehatcareuserprofilestore_userprofile_isempty"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1424",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendmultimodalattachment",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1437",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_copyattachmenttogemmacache"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1439",
+      "weight": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_sendpromptwithmultimodalattachment",
+      "target": "sehatapp_sehatcarereportstore_sehatcarereportstore_add"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/ChatbotActivity.java",
+      "source_location": "L1455",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_chatbotactivity_chatbotactivity_copyattachmenttogemmacache",
+      "target": "sehatapp_chatbotactivity_chatbotactivity_extensionforattachment"
     },
     {
       "relation": "calls",
@@ -7805,6 +8104,16 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
+      "source_location": "L362",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity",
+      "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
       "source_location": "L311",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8038,6 +8347,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
+      "source_location": "L182",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_openchatwithlatestresult",
+      "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_ismultimodalgemmaattachment"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
       "source_location": "L233",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8115,11 +8435,11 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
-      "source_location": "L350",
+      "source_location": "L326",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_extractandanalyze",
-      "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_truncate"
+      "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_handleattachment",
+      "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_ismultimodalgemmaattachment"
     },
     {
       "relation": "calls",
@@ -8131,6 +8451,17 @@
       "confidence_score": 1.0,
       "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_extractandanalyze",
       "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_runclassifierontext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/example/sehatapp/SymptomCheckerActivity.java",
+      "source_location": "L350",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_extractandanalyze",
+      "target": "sehatapp_symptomcheckeractivity_symptomcheckeractivity_truncate"
     },
     {
       "relation": "calls",
@@ -8450,9 +8781,9 @@
       "source_file": "tools/generate_launcher_icons.py",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_launcher_icons_py",
-      "target": "tools_generate_launcher_icons_draw_heart_with_cross",
-      "confidence_score": 1.0
+      "target": "tools_generate_launcher_icons_draw_heart_with_cross"
     },
     {
       "relation": "contains",
@@ -8460,9 +8791,9 @@
       "source_file": "tools/generate_launcher_icons.py",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_launcher_icons_py",
-      "target": "tools_generate_launcher_icons_render_icon",
-      "confidence_score": 1.0
+      "target": "tools_generate_launcher_icons_render_icon"
     },
     {
       "relation": "contains",
@@ -8470,9 +8801,9 @@
       "source_file": "tools/generate_launcher_icons.py",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_launcher_icons_py",
-      "target": "tools_generate_launcher_icons_main",
-      "confidence_score": 1.0
+      "target": "tools_generate_launcher_icons_main"
     },
     {
       "relation": "calls",
@@ -8481,9 +8812,9 @@
       "source_file": "tools/generate_launcher_icons.py",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_launcher_icons_render_icon",
-      "target": "tools_generate_launcher_icons_draw_heart_with_cross",
-      "confidence_score": 1.0
+      "target": "tools_generate_launcher_icons_draw_heart_with_cross"
     },
     {
       "relation": "calls",
@@ -8492,9 +8823,9 @@
       "source_file": "tools/generate_launcher_icons.py",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_launcher_icons_main",
-      "target": "tools_generate_launcher_icons_render_icon",
-      "confidence_score": 1.0
+      "target": "tools_generate_launcher_icons_render_icon"
     },
     {
       "relation": "contains",

@@ -39,6 +39,17 @@ android {
     androidResources {
         noCompress += listOf("tflite", "litertlm")
     }
+
+    // LiteRT-LM 0.11.x bundles LiteRT native libs; we also include LiteRT directly for other parts of the app.
+    // Resolve duplicate native library collisions during APK packaging.
+    packaging {
+        jniLibs {
+            pickFirsts += listOf(
+                "lib/**/libLiteRt.so",
+                "lib/**/libLiteRtClGlAccelerator.so"
+            )
+        }
+    }
 }
 
 dependencies {

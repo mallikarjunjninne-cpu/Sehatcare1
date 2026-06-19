@@ -6,6 +6,7 @@ import android.os.StatFs;
 
 import com.google.ai.edge.litertlm.Backend;
 import com.google.ai.edge.litertlm.Content;
+import com.google.ai.edge.litertlm.Contents;
 import com.google.ai.edge.litertlm.Conversation;
 import com.google.ai.edge.litertlm.ConversationConfig;
 import com.google.ai.edge.litertlm.Engine;
@@ -79,13 +80,18 @@ public class GemmaLocalManager {
     }
 
     public void generateReplyStreaming(String prompt, StreamingCallback callback) {
+        generateReplyStreaming(Collections.singletonList(new Content.Text(prompt)), callback);
+    }
+
+    public void generateReplyStreaming(List<Content> userContents, StreamingCallback callback) {
         if (callback == null) {
             return;
         }
         ioExecutor.execute(() -> {
             try {
                 initializeIfNeeded();
-                conversation.sendMessageAsync(prompt, new com.google.ai.edge.litertlm.MessageCallback() {
+                Contents contents = Contents.Companion.of(userContents);
+                conversation.sendMessageAsync(contents, new com.google.ai.edge.litertlm.MessageCallback() {
                     private String lastChunk = "";
                     private final StringBuilder accumulated = new StringBuilder();
 

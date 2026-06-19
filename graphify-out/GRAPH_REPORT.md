@@ -1,12 +1,12 @@
-# Graph Report - Sehatcare-main  (2026-05-15)
+# Graph Report - Sehatcare-main  (2026-06-16)
 
 ## Corpus Check
-- 33 files · ~46,586 words
+- 33 files · ~47,457 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 292 nodes · 571 edges · 21 communities (13 shown, 8 thin omitted)
-- Extraction: 78% EXTRACTED · 22% INFERRED · 0% AMBIGUOUS · INFERRED: 124 edges (avg confidence: 0.8)
+- 299 nodes · 596 edges · 21 communities (13 shown, 8 thin omitted)
+- Extraction: 79% EXTRACTED · 21% INFERRED · 0% AMBIGUOUS · INFERRED: 126 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -30,8 +30,8 @@
 - [[_COMMUNITY_Community 17|Community 17]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `ChatbotActivity` - 49 edges
-2. `SymptomCheckerActivity` - 25 edges
+1. `ChatbotActivity` - 55 edges
+2. `SymptomCheckerActivity` - 26 edges
 3. `GemmaLocalManager` - 20 edges
 4. `HybridHealthAssistant` - 17 edges
 5. `TFLiteDiseaseClassifier` - 11 edges
@@ -50,16 +50,16 @@
 ## Communities (21 total, 8 thin omitted)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.1
+Cohesion: 0.09
 Nodes (5): GemmaLocalManager, PrepareCallback, StreamingCallback, LatestSymptomSession, SehatCareSessionStore
 
 ### Community 4 - "Community 4"
-Cohesion: 0.16
-Nodes (3): AssistantResult, Callback, HybridHealthAssistant
-
-### Community 5 - "Community 5"
 Cohesion: 0.12
 Nodes (5): AutoCloseable, SehatCareTriageRules, ClassificationResult, Prediction, TFLiteDiseaseClassifier
+
+### Community 5 - "Community 5"
+Cohesion: 0.17
+Nodes (3): AssistantResult, Callback, HybridHealthAssistant
 
 ### Community 6 - "Community 6"
 Cohesion: 0.16
@@ -98,16 +98,16 @@ Nodes (3): draw_heart_with_cross(), main(), render_icon()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ChatbotActivity` connect `Community 0` to `Community 3`, `Community 7`?**
-  _High betweenness centrality (0.166) - this node is a cross-community bridge._
+  _High betweenness centrality (0.178) - this node is a cross-community bridge._
 - **Why does `SymptomCheckerActivity` connect `Community 2` to `Community 7`?**
-  _High betweenness centrality (0.086) - this node is a cross-community bridge._
-- **Why does `GemmaLocalManager` connect `Community 1` to `Community 0`, `Community 2`, `Community 4`?**
-  _High betweenness centrality (0.077) - this node is a cross-community bridge._
+  _High betweenness centrality (0.088) - this node is a cross-community bridge._
+- **Why does `GemmaLocalManager` connect `Community 1` to `Community 0`?**
+  _High betweenness centrality (0.075) - this node is a cross-community bridge._
 - **What connects `graphify`, `code:text (gemma-4-E2B-it.litertlm)`, `code:text (/data/local/tmp/llm/gemma-4-E2B-it.litertlm)` to the rest of the system?**
   _11 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.12 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
-- **Should `Community 5` be split into smaller, more focused modules?**
+  _Cohesion score 0.09 - nodes in this community are weakly interconnected._
+- **Should `Community 4` be split into smaller, more focused modules?**
   _Cohesion score 0.12 - nodes in this community are weakly interconnected._
